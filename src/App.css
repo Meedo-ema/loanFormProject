@@ -1,0 +1,75 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  color: white
+}
+body{
+  background-color: rgb(10, 0, 35);
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+label{
+  margin-top: 10px;
+}
+
+input, select {
+  width: 100%;
+  padding: 0 5px;
+  font-size: 1.2rem;
+  color: black;
+  background-color: white;
+  height: 30px;
+  border: none;
+}
+
+hr {
+  width: 95%;
+  color: black;
+  border: 1px solid;
+}
+
+.btnSubmit {
+  background-color: red;
+  color: black;
+  font-size: 1rem;
+  font-style: bold;
+  width: auto;
+  margin: 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+button:focus {
+  background-color: blue;
+  scale: 1.1;
+}
+
+button:disabled {
+  background-color: gray;
+  color: white;
+}
+#modal{
+  position: absolute;
+  background-color: rgba(0, 0, 0, .5);
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center
+}
+#modal-content{
+  background-color: white;
+  color: green;
+  padding: 5px;
+  width: 90%;
+  position: relative;
+}
